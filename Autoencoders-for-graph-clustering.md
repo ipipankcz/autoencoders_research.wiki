@@ -137,3 +137,13 @@ Experiments will be floating around the following scheme:
 * k-means on "coding" (encoder output) 
 * evaluation ('classical' evaluation metrics will be used here)    
 
+
+## Datasets sources
+
+ * [SNAP](https://snap.stanford.edu/data/)
+ * [MNIST](http://yann.lecun.com/exdb/mnist/)
+ * [DBLP - collection of bibliographic information on
+major computer science journals and proceedings](http://www.informatik.uni-trier.de/ ley/db/)
+ * [IMDB - internet movie db - monthly dumbs](http://www.imdb.com/interfaces) 
+ * [20 newsgroup - collection of approximately 20,000 newsgroup documents, partitioned (nearly) evenly across 20 different newsgroups](http://qwone.com/~jason/20Newsgroups/)
+

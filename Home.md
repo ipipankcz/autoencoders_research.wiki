@@ -55,12 +55,44 @@ benchmark dataset (580K), our method runs 1500
 times faster than the original spectral clustering._
 
 
-http://www.aaai.org/ocs/index.php/AAAI/AAAI16/paper/viewPDFInterstitial/12423/11715
-http://snap.stanford.edu/class/cs224w-2014/projects2014/cs224w-31-final.pdf
-http://arxiv.org/pdf/1508.04306
-http://arxiv.org/pdf/1509.00151
- * [Learning Deep Architectures for AI By Yoshua Bengio](http://www.iro.umontreal.ca/~bengioy/papers/ftml_book.pdf)
- * [Deeplearning books - autoencoders chapter](http://www.deeplearningbook.org/contents/autoencoders.html)
+* [Deep Neural Networks for Learning Graph Representations] (http://www.aaai.org/ocs/index.php/AAAI/AAAI16/paper/viewPDFInterstitial/12423/11715)
+
+    _In this paper, we propose a novel model for learning graph_
+_representations, which generates a low-dimensional vector_
+_representation for each vertex by capturing the graph structural_
+_information. Different from other previous research efforts,_
+_we adopt a random surfing model to capture graph_
+_structural information directly, instead of using the samplingbased_
+_method for generating linear sequences proposed by_
+_Perozzi et al. (2014)._
+
+* [Stanford CS224 course student project - Deep Learning with K-Means
+Applied to Community Detection in Networks](http://snap.stanford.edu/class/cs224w-2014/projects2014/cs224w-31-final.pdf)
+
+    _In this project we will create a new processing pipeline for nonoverlapping_
+_community detection in network structures based_
+_entirely on K-Means. We will show that this approach is similar_
+_to a traditional Deep Learning auto-encoder in its ability to learn_
+_useful representations of the original data in a lowerdimensional_
+_space, making the data clustering task easier to_
+_accomplish. _
+
+* [Deep clustering: Discriminative embeddings for
+segmentation and separation](http://arxiv.org/pdf/1508.04306)
+
+    _We address the problem of acoustic source separation in a deep learning framework_
+_we call “deep clustering”. Rather than directly estimating signals or masking_
+_functions, we train a deep network to produce spectrogram embeddings that are_
+_discriminative for partition labels given in training data._
+
+
+* [Learning A Task-Specific Deep Architecture For Clustering](http://arxiv.org/pdf/1509.00151)
+
+    _In this paper, we propose to emulate the sparse coding-based clustering_
+_pipeline in the context of deep learning, leading to a carefully_
+_crafted deep model benefiting from both. A feed-forward network_
+_structure, named TAGnet, is constructed based on a graphregularized_
+_sparse coding algorithm_
 
 
 

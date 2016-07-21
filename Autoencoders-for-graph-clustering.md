@@ -94,6 +94,30 @@ _crafted deep model benefiting from both. A feed-forward network_
 _structure, named TAGnet, is constructed based on a graphregularized_
 _sparse coding algorithm_
 
+* [Semi-supervised Spectral Clustering withautomatic propagation of pairwise constraints](https://www.dropbox.com/s/szl7vkgy2kbzf9x/CBMI2015_Draft_Paper.pdf?dl=0) 
+
+     _In  this  context,  this  paperstudies the impact of pairwise constraints to unsupervisedSpec-tral Clustering. We introduce a new generalization  of constraintpropagation which maximizes partitioning quality while reducingannotation costs. Experiments show the efficiency of the proposedscheme._
+
+* [Auto-Encoding Variational Bayes](https://arxiv.org/pdf/1312.6114v10.pdf)
+
+    _We introduce a stochastic variational inference_
+_and learning algorithm that scales to large datasets and, under some mild differentiability_
+_conditions, even works in the intractable case. Our contributions is_
+_two-fold. First, we show that a reparameterization of the variational lower bound_
+_yields a lower bound estimator that can be straightforwardly optimized using standard_
+_stochastic gradient methods. Second, we show that for i.i.d. datasets with_
+_continuous latent variables per datapoint, posterior inference can be made especially_
+_efficient by fitting an approximate inference model (also called a recognition_
+_model) to the intractable posterior using the proposed lower bound estimator._
+_Theoretical advantages are reflected in experimental results._
+
+* [Tutorial on Variational Autoencoders](http://arxiv.org/pdf/1606.05908v1.pdf)
+
+    _This tutorial introduces the_
+_intuitions behind VAEs, explains the mathematics behind them, and_
+_describes some empirical behavior. No prior knowledge of variational_
+_Bayesian methods is assumed._
+
 
 
 ## Current vision of experiments to take (this may change)

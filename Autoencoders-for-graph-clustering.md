@@ -141,22 +141,13 @@ Experiments will be floating around the following scheme:
 ## Datasets sources
 
  * [SNAP](https://snap.stanford.edu/data/)
-
-    huge database of large graphs from Stanford
-
+    database of large graphs from Stanford
  * [MNIST](http://yann.lecun.com/exdb/mnist/)
-
     collection of handwritten digits 
-
  * [DBLP](http://www.informatik.uni-trier.de/ ley/db/)
-
     collection of bibliographic information on major computer science journals and proceedings
-
  * [IMDB](http://www.imdb.com/interfaces)
-
-    nternet movie db - monthly dumb
-
+    Internet movie db - monthly dumb
  * [20 newsgroup](http://qwone.com/~jason/20Newsgroups/)
-
     collection of approximately 20,000 newsgroup documents, partitioned (nearly) evenly across 20 different newsgroups
 

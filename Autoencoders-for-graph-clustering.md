@@ -149,7 +149,7 @@ Experiments will be floating around the following scheme:
 * choosing landmarks (or folding/compressing graphs to limited number of 'supernodes') 
 
     the main challenge here is to investigate existing techniques and choose a 'proper' subset of these techniques for further experiments.
-* getting reduced representation of input data based on autoencoders 
+* obataining reduced representation of input data based on autoencoders 
 
     review of existing autoencoders - what types of autoencoders have been already used for clustering? The element that varies the most between different types of them is regularization term - usually to achieve sparsity - but other techniques like "Denoising autoencoders" seem interesting too )
 * k-means on "coding" (encoder output) 

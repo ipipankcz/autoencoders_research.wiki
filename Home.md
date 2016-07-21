@@ -10,10 +10,9 @@ Experiments will be floating around the following scheme:
 
 1. input graph choice (probably based on similarity matrices of 'classical datasets')
 2. choosing landmarks (or folding/compressing graphs to limited number of 'supernodes') - the main challenge here is to investigate existing techniques and choose a 'proper' subset of these techniques for further experiments.
-3. review of existing autoencoders - what types of autoencoders have been already used for clustering? The element that varies the most between different types of them is regularization term (usually to achieve sparsity) - but other techniques like "Denoising autoencoders" (where input is a bit changed) seem interesting too 
-4. after choosing subset of autoencoders to experiment with, the next phase is to apply them to previously chosen datasets to get the "coding" - new representation of data 
-5. k-means on "coding" 
-6. evaluation ('classical' evaluation metrics will be used here)    
+3. getting reduced representation of input data based on autoencoders ( review of existing autoencoders - what types of autoencoders have been already used for clustering? The element that varies the most between different types of them is regularization term - usually to achieve sparsity - but other techniques like "Denoising autoencoders" seem interesting too )
+4. k-means on "coding" (encoder output) 
+5. evaluation ('classical' evaluation metrics will be used here)    
 
 
 ## Recommended reads: 

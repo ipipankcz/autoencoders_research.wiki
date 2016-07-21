@@ -141,7 +141,7 @@ _Bayesian methods is assumed._
 
 
 
-# Current vision of experiments to take (this may change)
+# Current vision of experiments  (this may change)
 
 Experiments will be floating around the following scheme: 
 

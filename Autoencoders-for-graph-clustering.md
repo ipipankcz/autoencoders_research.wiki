@@ -1,14 +1,3 @@
-Table of Contents
-=================
-
-    * [Project goal](#project-goal)
-    * [Recommended reads:](#recommended-reads)
-      * [Deep learning / neural nets (overview):](#deep-learning--neural-nets-overview)
-      * [Papers to read/scan:](#papers-to-readscan)
-    * [Current vision of experiments to take (this may change)](#current-vision-of-experiments-to-take-this-may-change)
-    * [Datasets sources](#datasets-sources)
-    * [Software](#software)
-
 ## Project goal 
 
 Main goal of the project is to investigate how different types of autoencoders are suited for graph clustering (possibly large). 

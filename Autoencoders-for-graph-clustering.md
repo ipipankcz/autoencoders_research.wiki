@@ -28,7 +28,7 @@ next steps:
 
 
  * [Learning Deep Architectures for AI By Yoshua Bengio](http://www.iro.umontreal.ca/~bengioy/papers/ftml_book.pdf)
- * [Deeplearning books - autoencoders chapter](http://www.deeplearningbook.org/contents/autoencoders.html)
+ * [Deeplearning book - autoencoders chapter](http://www.deeplearningbook.org/contents/autoencoders.html)
  * [Deep learning tutorial - python](http://deeplearning.net/tutorial/deeplearning.pdf)
  * [Machine learning subreddit](www.reddit.com/r/machinelearning) 
 

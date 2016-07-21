@@ -1,4 +1,4 @@
-# Project goal 
+## Project goal 
 
 Main goal of the project is to investigate how different types of autoencoders are suited for graph clustering (possibly large). 
 

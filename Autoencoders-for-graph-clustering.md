@@ -1,12 +1,24 @@
 Main goal of the project is to investigate how different types of autoencoders are suited for graph clustering (possibly large). 
 
+
+
+Table of Contents
+=================
+
+    * [Recommended reads:](#recommended-reads)
+      * [Deep learning / neural nets (overview):](#deep-learning--neural-nets-overview)
+      * [Papers to read/scan:](#papers-to-readscan)
+    * [Current vision of experiments to take (this may change)](#current-vision-of-experiments-to-take-this-may-change)
+    * [Datasets sources](#datasets-sources)
+    * [Software](#software)
+
 The main inspiration for the project comes from paper titled: [Learning Deep Representations for Graph Clustering](https://www.microsoft.com/en-us/research/publication/learning-deep-representations-for-graph-clustering/) although other ideas/inspiration may appear and take over. 
 
 `next step: to produce similarity/adjacency matrices for experiments + describe and link them here`
 
-## Recommended reads: 
+# Recommended reads: 
 
-### Deep learning / neural nets (overview):
+## Deep learning / neural nets (overview):
 
 
  * [Learning Deep Architectures for AI By Yoshua Bengio](http://www.iro.umontreal.ca/~bengioy/papers/ftml_book.pdf)
@@ -15,7 +27,7 @@ The main inspiration for the project comes from paper titled: [Learning Deep Rep
  * [Machine learning subreddit](www.reddit.com/r/machinelearning) 
 
     level of subsribers vary from absolute beginners to [top researchers](https://www.reddit.com/r/MachineLearning/comments/1ysry1/ama_yoshua_bengio/)
-### Papers to read/scan: 
+## Papers to read/scan: 
 
 * [Large-Scale Spectral Clustering on Graphs, Liu, Wang](https://www.microsoft.com/en-us/research/wp-content/uploads/2013/08/ijcai13escg.pdf)
 
@@ -123,7 +135,7 @@ _Bayesian methods is assumed._
 
 
 
-## Current vision of experiments to take (this may change)
+# Current vision of experiments to take (this may change)
 
 Experiments will be floating around the following scheme: 
 
@@ -138,7 +150,7 @@ Experiments will be floating around the following scheme:
 * evaluation ('classical' evaluation metrics will be used here)    
 
 
-## Datasets sources
+# Datasets sources
 
  * [SNAP](https://snap.stanford.edu/data/)
     database of large graphs from Stanford
@@ -151,6 +163,6 @@ Experiments will be floating around the following scheme:
  * [20 newsgroup](http://qwone.com/~jason/20Newsgroups/)
     collection of approximately 20,000 newsgroup documents, partitioned (nearly) evenly across 20 different newsgroups
 
-## Software
+# Software
 
 * [TensorFlow with python API](https://www.tensorflow.org/)

@@ -11,6 +11,7 @@ The main inspiration for the project comes from paper titled: [Learning Deep Rep
 
  * [Learning Deep Architectures for AI By Yoshua Bengio](http://www.iro.umontreal.ca/~bengioy/papers/ftml_book.pdf)
  * [Deeplearning books - autoencoders chapter](http://www.deeplearningbook.org/contents/autoencoders.html)
+ * [Deep learning tutorial - python](http://deeplearning.net/tutorial/deeplearning.pdf)
 
 ### Papers to read/scan: 
 

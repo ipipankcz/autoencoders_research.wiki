@@ -153,3 +153,6 @@ Experiments will be floating around the following scheme:
  * [20 newsgroup](http://qwone.com/~jason/20Newsgroups/)
     collection of approximately 20,000 newsgroup documents, partitioned (nearly) evenly across 20 different newsgroups
 
+## Software
+
+* [TensorFlow with python API](https://www.tensorflow.org/)

@@ -12,7 +12,9 @@ The main inspiration for the project comes from paper titled: [Learning Deep Rep
  * [Learning Deep Architectures for AI By Yoshua Bengio](http://www.iro.umontreal.ca/~bengioy/papers/ftml_book.pdf)
  * [Deeplearning books - autoencoders chapter](http://www.deeplearningbook.org/contents/autoencoders.html)
  * [Deep learning tutorial - python](http://deeplearning.net/tutorial/deeplearning.pdf)
+ * [Machine learning subreddit](www.reddit.com/r/machinelearning) 
 
+    level of subsribers vary from absolute beginners to [top researchers](https://www.reddit.com/r/MachineLearning/comments/1ysry1/ama_yoshua_bengio/)
 ### Papers to read/scan: 
 
 * [Large-Scale Spectral Clustering on Graphs, Liu, Wang](https://www.microsoft.com/en-us/research/wp-content/uploads/2013/08/ijcai13escg.pdf)

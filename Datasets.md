@@ -99,5 +99,5 @@ Each row indicates a symmetric connection between indices, for example first row
 ```
 0	1
 ```
-means a *symmetric* connection between objects indexed with 0 and 1. 
+means a **symmetric** connection between objects indexed with 0 and 1. 
 

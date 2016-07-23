@@ -14,21 +14,36 @@ Here, as we are after graph clustering, MNIST dataset will be represented as sim
 
 * sparse K-nn matrices will be created (with different values of K) 
 
-Let's do it: 
+Let's do it. One option to quickly compute distance matrix is to use package called [Distances](https://github.com/JuliaStats/Distances.jl). Unfortunately in our case distance matrix is quite heavy 
 
-```julia
-# loading the data 
-using MNIST 
+`(60000 * 60000 * 64) / (1024 * 1024 * 1024)`
+
+results in over 200 GB of memory (which is way beyond out memory limit). Instead, we need to compute its k-nn sparse version directly (looping over data points)
+
+```julia 
+# If not installed - add packages 
+# Pkg.add("ProgressMeter"); Pkg.add("MNIST"); Pkg.add("Distances")
+
+using MNIST
+using Distances
+using ProgressMeter
+
 data, labels = MNIST.traindata();
 # normalization 
 data  = (data .- mean(data,2)) / std(data .- mean(data,2))
+
+nrOfDataPoints = size(data,2)
+K = 50;
+distanceMatrix = spzeros(nrOfDataPoints, nrOfDataPoints);
+
+@showprogress 1 "Computing euclidean distances between elements..." for i in 1:nrOfDataPoints
+    distances = colwise(Euclidean(), data[:,i], data);
+    neighbors = selectperm(distances, 1:(K+1));
+    neighbors = neighbors[neighbors .!= i];
+    distanceMatrix[neighbors,i] = distances[neighbors];    
+end
 ```
 
-One option to quickly compute distance matrix is to use package called [Distances](https://github.com/JuliaStats/Distances.jl) unfortunately in our case distance matrix is quite heavy 
-`(60000 * 60000 * 64) / (1024 * 1024 * 1024)`
-results in over 200 Gb of memory (which is way beyond out limit) 
-   
-Instead, we need to compute its k-nn sparse version directly (looping over data points)
 
   
 

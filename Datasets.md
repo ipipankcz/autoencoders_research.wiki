@@ -55,3 +55,13 @@ close(matlabFile)
 ```
 
 MNIST (binary) similarity matrix (or just adjacency matrix) can be downloaded from [here](https://www.dropbox.com/s/7tbjnrpuehvssbj/mnist.mat?dl=0)
+
+
+# DBLP 
+
+DBLP is available via SNAP database [here](https://snap.stanford.edu/data/com-DBLP.html). In particular, we are after [this](https://snap.stanford.edu/data/bigdata/communities/com-dblp.ungraph.txt.gz) file 
+
+_The DBLP computer science bibliography provides a comprehensive list of research papers in computer science. We construct a co-authorship network where two authors are connected if they publish at least one paper together. Publication venue, e.g, journal or conference, defines an individual ground-truth community; authors who published to a certain journal or conference form a community._
+
+
+Our task now is a bit easier because the dataset is almost ready (if not just ready) to use. It is alead

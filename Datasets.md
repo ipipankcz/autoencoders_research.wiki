@@ -48,7 +48,8 @@ It may take some time: `Computing euclidean distances between elements...  5%  E
 Very last thing to do is saving our matrices in matlab format with [MAT.jl](https://github.com/simonster/MAT.jl):
 
 ```julia 
-file = matopen("mnist_simmatrix.mat", "w")
-write(file, "similarityMatrix", similarityMatrix)
-close(file)
+matlabFile = matopen("$YOUR_PATH/mnist.mat", "w")
+write(matlabFile, "similarityMatrix", similarityMatrix);
+write(matlabFile, "labels", labels);
+close(matlabFile)
 ```

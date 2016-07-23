@@ -1,1 +1,0 @@
-Explore pages section to read about specific topics 

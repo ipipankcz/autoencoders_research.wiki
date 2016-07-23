@@ -190,3 +190,5 @@ write(matlabFile, "similarityMatrix", similarityMatrix);
 close(matlabFile)
 ```
 
+Again, final similarity matrix can be found [here](https://www.dropbox.com/s/hytiz5zw7dltmyy/dblp.mat?dl=0)
+

@@ -44,6 +44,21 @@ distanceMatrix = spzeros(nrOfDataPoints, nrOfDataPoints);
 end
 ```
 
+It may take some time: `Computing euclidean distances between elements...  5%  ETA: 0:31:06` 
 
-  
+Once, computation is done, we can now map our distance matrix to similarity matrix - it is rather easy with the following: 
+
+```
+# define higher-order function - parametrized with gaussian sigma 
+function gaussianSimilarity(sigma)
+  return x -> exp((-x^2)/(2*sigma^2))
+end 
+
+sigma = 2.0;
+similarityMatrix = map(gaussianSimilarity(sigma), distanceMatrix);
+```
+
+
+
+
 

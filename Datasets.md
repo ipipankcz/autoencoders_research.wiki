@@ -53,3 +53,5 @@ write(matlabFile, "similarityMatrix", similarityMatrix);
 write(matlabFile, "labels", labels);
 close(matlabFile)
 ```
+
+MNIST (binary) similarity matrix (or just adjacency matrix) can be downloaded from [here](https://www.dropbox.com/s/7tbjnrpuehvssbj/mnist.mat?dl=0)

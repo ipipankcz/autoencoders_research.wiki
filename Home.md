@@ -1,1 +1,1 @@
-Welcome to the autoencoders_research wiki!
+Explore pages section to read about specific topics 

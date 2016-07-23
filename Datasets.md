@@ -172,3 +172,21 @@ function readSparseBinaryMatrixFromSNAP(filename)
     return binaryMatrix;
 end
 ```
+
+Function does not assume matrix symmetry so we need to take care of it outside 
+
+```julia
+binaryMatrix = readSparseBinaryMatrixFromSNAP("$YOUR_PATH/com-dblp.ungraph.txt");
+# symmetry 
+similarityMatrix = binaryMatrix + binaryMatrix' 
+```
+
+Finally we can save our sparse matrix using matlab format again
+
+```julia 
+using MAT;
+matlabFile = matopen("$YOUR_PATH/dblp.mat", "w")
+write(matlabFile, "similarityMatrix", similarityMatrix);
+close(matlabFile)
+```
+

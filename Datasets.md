@@ -95,9 +95,80 @@ Our task now is a bit easier because the dataset is almost ready (if not just re
 1	7979
 ```
 
-Each row indicates a symmetric connection between indices, for example first row
+Header (commented section) provides meta data on a dataset and each (uncommented) row indicates a symmetric connection between indices, for example first row
 ```
 0	1
 ```
 means a **symmetric** connection between objects indexed with 0 and 1. 
 
+One tiny problem here is that even though we know the exact number of objects in a graph indices goes beyond that number, for example
+```
+0	413808
+``` 
+
+We need to find a mapping between indices in a file and 'proper' indices for our resulting future matrix -  `1:317080`. This requires a two full file scan (building a dictionary/mapping + building matrix), but that is not a big deal as file has 'only' about mln entries. 
+
+
+here is the simple function to do so: 
+
+
+```julia
+using MAT
+using ProgressMeter
+
+function readSparseBinaryMatrixFromSNAP(filename)
+    f = open(filename)
+
+    # this part is for progress meter
+    seekend(f)
+    fileSize = position(f)
+    seekstart(f)
+    progressMapping = Progress(fileSize, 1, "Building indices mapping...")
+
+    #creating a mapping
+    indicesMapping = Dict{Int, Int}();
+    i = 1
+    while !eof(f)
+        fileline = readline(f)
+        if fileline[1] == '#'
+            continue
+        end
+        matches = matchall(r"\d+", fileline)
+        indexLeft = parse(Int,matches[1]);
+        indexRight = parse(Int,matches[2]);
+        if !haskey(indicesMapping, indexLeft)
+            indicesMapping[indexLeft] = i
+            i = i + 1
+        end
+
+        if !haskey(indicesMapping, indexRight)
+            indicesMapping[indexRight] = i
+            i = i + 1
+        end
+        update!(progressMapping, position(f))
+    end
+
+    #  reset file position to ist beginning
+    seekstart(f)
+    binaryMatrix = spzeros(i - 1, i - 1);
+    # this part is for progress meter
+    progressMatrix = Progress(fileSize, 1, "Building binary matrix ...")
+
+    #build final matrix
+    while !eof(f)
+        fileline = readline(f)
+        if fileline[1] == '#'
+            continue
+        end
+        matches = matchall(r"\d+", fileline)
+        indexLeft = parse(Int,matches[1]);
+        indexRight = parse(Int,matches[2]);
+        binaryMatrix[indicesMapping[indexLeft], indicesMapping[indexRight]] = 1
+        update!(progressMatrix, position(f))
+    end
+
+    # close file
+    close(f)
+    return binaryMatrix;
+end
+```

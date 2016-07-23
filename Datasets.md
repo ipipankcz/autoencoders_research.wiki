@@ -36,7 +36,8 @@ nrOfDataPoints = size(data,2)
 K = 50;
 distanceMatrix = spzeros(nrOfDataPoints, nrOfDataPoints);
 
-@showprogress 1 "Computing euclidean distances between elements..." for i in 1:nrOfDataPoints
+progress = "Computing euclidean distances between elements...";
+@showprogress 1 progress for i in 1:nrOfDataPoints
     distances = colwise(Euclidean(), data[:,i], data);
     neighbors = selectperm(distances, 1:(K+1));
     neighbors = neighbors[neighbors .!= i];

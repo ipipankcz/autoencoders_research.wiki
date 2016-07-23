@@ -59,9 +59,45 @@ MNIST (binary) similarity matrix (or just adjacency matrix) can be downloaded fr
 
 # DBLP 
 
-DBLP is available via SNAP database [here](https://snap.stanford.edu/data/com-DBLP.html). In particular, we are after [this](https://snap.stanford.edu/data/bigdata/communities/com-dblp.ungraph.txt.gz) file 
-
 _The DBLP computer science bibliography provides a comprehensive list of research papers in computer science. We construct a co-authorship network where two authors are connected if they publish at least one paper together. Publication venue, e.g, journal or conference, defines an individual ground-truth community; authors who published to a certain journal or conference form a community._
 
+We will access DBLP dataset via [SNAP](https://snap.stanford.edu/data/com-DBLP.html). In particular, we are after [this](https://snap.stanford.edu/data/bigdata/communities/com-dblp.ungraph.txt.gz) file containing network connections. 
 
-Our task now is a bit easier because the dataset is almost ready (if not just ready) to use. It is alead
+
+
+Our task now is a bit easier because the dataset is almost ready (if not just ready) to use. After unpacking and opening txt file its content looks like:
+
+```
+# Undirected graph: ../../data/output/dblp.ungraph.txt
+# DBLP
+# Nodes: 317080 Edges: 1049866
+# FromNodeId	ToNodeId
+0	1
+0	2
+0	4519
+0	23073
+0	33043
+0	33971
+0	75503
+0	101215
+0	120044
+0	123880
+0	124002
+0	206567
+0	274042
+0	369692
+0	411025
+0	413808
+1	2
+1	5915
+1	7741
+1	7852
+1	7979
+```
+
+Each row indicates a symmetric connection between indices, for example first row
+```
+0	1
+```
+means a *symmetric* connection between objects indexed with 0 and 1. 
+

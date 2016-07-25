@@ -37,7 +37,22 @@ Another important bit is **number of hidden neurons** in single autoencoder. Thi
 
 The next thing to consider when thinking of single autoencoder is a neuron activation functions. Authors do not provide exactly what types of activations they tried, they mention `sigmoid` and `tanh` as possible examples of activations (being a clue these particular activations were used). 
 
-Yet another thing is error/cost function (mysterious equation (6)) .  In our case it 
+Yet another thing is error/cost function (mysterious equation (6)):
+
+![error](https://s3.eu-central-1.amazonaws.com/autoencoders/error.png)
+
+First (left) compoenent is 'classical' reconstruction error (input and outlayer has the same size), `n` is number of nodes in a graph `G`. Second component is the sparsity regularizatiom term (read [more](http://ufldl.stanford.edu/wiki/index.php/Autoencoders_and_Sparsity)) with `beta` being hyper-parameter. 
+
+Cost/error function minimization is done via (most probably - authors mention SGD) stochastic gradient descent and backpropagation. 
+
+ 
+## Using hidden layer output values as input 
+
+The next step is to produce hidden output vector for each elements of input data and form the embedding that serves as input for the next loop iteration (number of iterations is parametrized with `Gamma`
+
+
+# K-means, 
+
 
  
 

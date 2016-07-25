@@ -7,8 +7,10 @@ First paper to go is [Learning Deep Representations for Graph Clustering](https:
 
 
 The core algorithm used in this paper looks like below:
+(please ignore equation (6) for now - it is explained below) 
 
 ![algorithm](http://autoencoders.s3.eu-central-1.amazonaws.com/graphEncoder.png)
+
 
 Let's take a closer look. Algorithm consumes graph `G` with `n` nodes and its adjacency matrix (similarity matrix) `S` and produces k-means clustering result ([partition of a set](https://en.wikipedia.org/wiki/Partition_of_a_set)). 
 
@@ -22,17 +24,20 @@ Let's take a helicopter perspective on the main loop of the algorithm and get de
 
 ### First (central, most important) step: building and then training three layer sparse autoencoder. 
 
-This is the main component of this technique (also most expensive computationally). There is a couple of things that has to be considered/pointed out here. 
+This is the main component of this technique (also most expensive computationally). The purpose of this step is to later treat hidden layer outputs (values computed by hidden layer) as input for autoencoder in the next iteration (here is where deepness kicks in, our encoders are stacked one on another and trained in greedy-wise fashion)
+  
+There is a couple of things that has to be considered/pointed out here:
 
 Let's start with **single autoencoder network architecture**. Authors mention their network is 3-layer autoencoder which we can decode into scheme like 
 
 `input layer` => `hidden layer` => `output layer`
 
-and it is in fact basic architecture.
 
-Another important bit is **number of hidden neurons** in single autoencoder. This is parametrized (authors do not provide number of neurons in hidden layers). 
+Another important bit is **number of hidden neurons** in single autoencoder. This is a parameter (and authors do not provide number of neurons in hidden layers). 
 
 The next thing to consider when thinking of single autoencoder is a neuron activation functions. Authors do not provide exactly what types of activations they tried, they mention `sigmoid` and `tanh` as possible examples of activations (being a clue these particular activations were used). 
+
+Yet another thing is error/cost function (mysterious equation (6)) .  In our case it 
 
  
 

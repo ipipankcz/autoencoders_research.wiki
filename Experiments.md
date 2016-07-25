@@ -46,12 +46,20 @@ First (left) compoenent is 'classical' reconstruction error (input and outlayer 
 Cost/error function minimization is done via (most probably - authors mention SGD) stochastic gradient descent and backpropagation. 
 
  
-## Using hidden layer output values as input 
+### Using hidden layer output values as input 
 
 The next step is to produce hidden output vector for each elements of input data and form the embedding that serves as input for the next loop iteration (number of iterations is parametrized with `Gamma`
 
 
-# K-means, 
+## Final step - k-means 
+
+Given final embedding, authors run k-means algorithm 
+
+
+## Thoughts on possible improvements: 
+
+One way to possibly improve the results is to train the network in non-greedy fashion (possibly with greedy pre-training). Another possibility is to feed  autoencoder  with `X^k` (with small `k`) instead of `X` 
+
 
 
  

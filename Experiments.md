@@ -15,9 +15,12 @@ Let's take a closer look. Algorithm consumes graph `G` with `n` nodes and its ad
 
 There is a a pre-processing step (prior to main loop) that produces matrix `X` that is column-stochastic matrix (that may represent transition matrix of a random walk process). Columns of this matrix `X` are then interpret as single input vectors to stacked autoencoder - deep autoencoder (meaning it has many hidden layers) trained in a greedy fashion (we will soon find out what it means). 
 
+
+## Main loop of the GraphEncoder method: 
+
 Let's take a helicopter perspective on the main loop of the algorithm and get deeper to the core step by step. The main loop procedure starts with building and then training **three** layer **sparse** autoencoder with input data `X`.
 
-## Building and then training three layer sparse autoencoder. 
+### First (central, most important) step: building and then training three layer sparse autoencoder. 
 
 
   

@@ -22,6 +22,18 @@ Let's take a helicopter perspective on the main loop of the algorithm and get de
 
 ### First (central, most important) step: building and then training three layer sparse autoencoder. 
 
-This is the main component of this technique (also most expensive computationally). 
+This is the main component of this technique (also most expensive computationally). There is a couple of things that has to be considered/pointed out here. 
+
+Let's start with **single autoencoder network architecture**. Authors mention their network is 3-layer autoencoder which we can decode into scheme like 
+
+`input layer` => `hidden layer` => `output layer`
+
+and it is in fact basic architecture.
+
+Another important bit is **number of hidden neurons** in single autoencoder. This is parametrized (authors do not provide number of neurons in hidden layers). 
+
+The next thing to consider when thinking of single autoencoder is a neuron activation functions. Authors do not provide exactly what types of activations they tried, they mention `sigmoid` and `tanh` as possible examples of activations (being a clue these particular activations were used). 
+
+ 
 
 

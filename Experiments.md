@@ -10,7 +10,14 @@ The core algorithm used in this paper looks like below:
 
 ![algorithm](http://autoencoders.s3.eu-central-1.amazonaws.com/graphEncoder.png)
 
-Let's take a closer look. Algorithm consumes graph `G` with `n` nodes and its adjacency matrix (similarity matrix) `S` and produces k-means clustering result ([partition of a set](https://en.wikipedia.org/wiki/Partition_of_a_set))
+Let's take a closer look. Algorithm consumes graph `G` with `n` nodes and its adjacency matrix (similarity matrix) `S` and produces k-means clustering result ([partition of a set](https://en.wikipedia.org/wiki/Partition_of_a_set)). 
 
-There is a a pre-processing step (prior to main loop) that produces matrix `X` that is column-stochastic matrix (that may represent transition matrix of a random walk process)
 
+There is a a pre-processing step (prior to main loop) that produces matrix `X` that is column-stochastic matrix (that may represent transition matrix of a random walk process). Columns of this matrix `X` are then interpret as single input vectors to stacked autoencoder - deep autoencoder (meaning it has many hidden layers) trained in a greedy fashion. 
+
+Let's take a helicopter perspective on the main loop of the algorithm and get deeper to the core step by step. The main loop procedure starts with building and then training **three** layer **sparse** autoencoder with input data `X`.
+
+## Building and then training **three** layer **sparse**
+
+
+  

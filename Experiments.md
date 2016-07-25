@@ -22,5 +22,6 @@ Let's take a helicopter perspective on the main loop of the algorithm and get de
 
 ### First (central, most important) step: building and then training three layer sparse autoencoder. 
 
+This is the main component of this technique (also most expensive computationally). 
 
-  
+

@@ -73,7 +73,31 @@ Autoencoder NMI (mean after 50 experiments): 0.826
 
 spectral clustering NMI (mean after 50 experiments): 0.84
 
-Not bad 
+**Not bad**
+
+
+### Experiment \#3
+
+In this experiment we will try to construct simlarity matrix in a different way. First we will build euclidean distance matrix and then map it to similarity matrix through gaussian kernel. 
+
+Given data matrix X we proceed in a following way:
+
+1. normalize initial data matrix X such that each feature is normally distributed 
+2. construct euclidean distance matrix 
+3. construct similarity matrix S via gaussian kernel with bandwidth 0.1 
+
+
+Again we run spectral clustering (on S) and deep autoencoder with Adam optimizer: 
+
+
+Autoencoder NMI (mean after 50 experiments): 0.876
+
+spectral clustering NMI (mean after 50 experiments): 0.855 
+
+**GOOD**
+
+
+
 
 
 

@@ -33,6 +33,7 @@ Optimization algorithm: Adam with default hyperparameters
 Using matrix constracted in such manner we get the following results: 
 
 Autoencoder NMI (mean after 50 experiments): 0.45 
+
 spectral clustering NMI (mean after 50 experiments): 0.84
 
 We can see two possible reasons for failure - first, extra information on a diagonal may make it harder for a network to learn parameters, second - as our output decoder layer is sigmoid network expects data to be from range (0-1) - here normalized cosine similarities are low and it is difficult for the network to learn parameters using sigmoid 
@@ -58,7 +59,7 @@ Same routine for Autoencoder:
 2. construct cosine similarity matrix S 
 3. input matrix: X = D^(-1) * S 
 4. zero out X diagonal 
-5. for each entry c of a column C perform: c = [c - min(C)] / (max(C)] 
+5. for each entry c of a column C perform: c = [c - min(C)] / max(C)
 
 Again, autoencoder is given by: 
 
@@ -68,9 +69,11 @@ decoder: 5 -> sigmoid activation -> 178
 
 Optimization algorithm: Adam with default hyperparameters 
 
+Autoencoder NMI (mean after 50 experiments): 0.826
 
+spectral clustering NMI (mean after 50 experiments): 0.84
 
-
+Not bad 
 
 
 

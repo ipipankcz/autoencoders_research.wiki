@@ -85,6 +85,8 @@ Given data matrix X we proceed in a following way:
 1. normalize initial data matrix X such that each feature is normally distributed 
 2. construct euclidean distance matrix 
 3. construct similarity matrix S via gaussian kernel with bandwidth 0.1 
+4. zero out diagonal entries 
+
 
 
 Again we run spectral clustering (on S) and deep autoencoder with Adam optimizer: 

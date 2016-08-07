@@ -58,7 +58,7 @@ Same routine for Autoencoder:
 2. construct cosine similarity matrix S 
 3. input matrix: X = D^(-1) * S 
 4. zero out X diagonal 
-5 for each entry c of a column C perform: c = [c - min(C)] / (max(C)] 
+5. for each entry c of a column C perform: c = [c - min(C)] / (max(C)] 
 
 Again, autoencoder is given by: 
 
